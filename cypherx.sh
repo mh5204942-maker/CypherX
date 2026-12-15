@@ -19,10 +19,10 @@ show_banner() {
 \____/\__, / .___/_/ /_/\___/_/  /_/|_|  
      /____/_/                
 EOF
+	echo -e "${Yellow}==========================================================${Nc}"
 	echo -e "${Nc}${Bold} [ Encryption | Steganography | Hash & Entropy ]${Nc}"
-	echo -e "${Yellow}=================================================${Nc}"
+	echo -e "${Yellow}==========================================================${Nc}"
 }
-show_banner
 
 dependencies_cheack() {
 
@@ -43,5 +43,73 @@ dependencies_cheack() {
 		sleep 2
 	fi
 }
-
 dependencies_cheack
+
+while true; do
+
+	show_banner
+	echo -e "${Cyan} Your current diractory is: [$(pwd)]${Nc}"
+	echo "-----------------------------------------------------"
+	echo -e "${Red}Currently working on these cases.....${Nc}"
+	echo -e "1)option 1"
+	echo -e "2)option 2"
+	echo -e "3)option 3"
+	echo -e "4)option 4"
+	echo -e "5)option 5"
+	echo -e "6)option 6"
+	echo -e "7)option 7"
+	echo -e "0)option 0"
+
+echo "----------------------------------------------"
+
+read -rp "Chose option between [0-7]: " choice
+
+echo "----------------------------------------------"
+
+case "$choice" in
+
+	1)
+		echo "Working...."
+		sleep 2
+	;;
+
+
+	2)
+		echo "Working....."
+		sleep 2
+	;;
+
+	3)
+		echo "Working......"
+		sleep 2
+	;;
+
+	4)
+		echo "working....."
+		sleep 2
+	;;
+
+	5)
+		echo "Working....."
+		sleep 2
+	;;
+
+	6)
+		echo "Working......"
+		sleep 2
+	;;
+
+	7)
+		echo "Working....."
+		sleep 2
+	;;
+
+	0)
+		echo "==============================================="
+		echo -e "${Yellow}[*]Exitting..............${Nc}"
+		echo "==============================================="
+		sleep 2
+		exit 0
+	;;
+esac
+done
